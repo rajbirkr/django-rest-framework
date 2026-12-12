@@ -21,7 +21,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
 
     #web application end points
-    path('students/', include('students.urls')),
+    path('students/', include('apps.students.urls')),
 
 
     # API end points

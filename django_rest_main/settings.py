@@ -39,9 +39,9 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     "rest_framework",
     #local apps
-    'students',
+    'apps.students',
     'api',
-    'employees',
+    'apps.employees',
     
     
 ]

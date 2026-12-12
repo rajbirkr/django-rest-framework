@@ -1,6 +1,6 @@
 from django.shortcuts import render
 # from django.http import JsonResponse
-from students.models import Student
+from apps.students.models import Student
 from .serializers import StudentSerializer
 from rest_framework.response import Response
 from rest_framework import status
@@ -57,7 +57,7 @@ def studentdetailView(request,pk):
 # class base view
 
 from rest_framework.views import APIView
-from employees.models import Employee
+from apps.employees.models import Employee
 from .serializers import EmployeeSerializer
 
 class Employees(APIView):
